@@ -15,5 +15,5 @@ The language has a simple to use CLI.
 The way to compile a file to an exe is as follows.
 </p>
 <p>
-` lf main.lf -o main.exe ` If no exe file is provided the default is a.exe.
+<code> lf main.lf -o main.exe </code> If no exe file is provided the default is a.exe.
 </p>
