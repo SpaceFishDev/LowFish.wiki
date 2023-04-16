@@ -1,13 +1,13 @@
 There are a few ways to control the flow of a Lowfish program.
 There are the usual:
-```py
+```less
 while(true)
 {
   # do something
 }
 ```
 OR
-```py
+```less
 if(true)
 {
   # do something
@@ -16,7 +16,7 @@ if(true)
 But there is a key mention.
 We have the unless keyword.
 
-```py
+```less
 unless(false)
 {
  # Loop
